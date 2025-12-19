@@ -1,0 +1,8 @@
+Ham
+search Hamlet
+insert NewBook
+search NewBook
+delete Hamlet
+search Hamlet
+The
+quit
